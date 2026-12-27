@@ -1,0 +1,33 @@
+{
+ "n": 4811,
+ "name": "Garment Patternmaking Organizer",
+ "function": "garment patternmaking organizer with cards, collections, records and shared responsibilities",
+ "palette": "#fb8500",
+ "layout": "fitting",
+ "port": 48110,
+ "defaults": [
+  20.0,
+  5.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  15.0,
+  1.88,
+  20.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (patterns and blocks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M36 18 h40 l14 26 -12 8 v50 H42 V52 L30 44 Z\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M42 68 h36 M60 52 v50\" stroke=\"#fb8500\" stroke-width=\"4\" stroke-dasharray=\"6 6\"/></svg>"
+}
